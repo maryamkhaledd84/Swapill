@@ -1,0 +1,1079 @@
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.5:3000
+- Environments: .env
+✓ Ready in 1247ms
+
+ GET / 200 in 2.2s (next.js: 890ms, application-code: 1298ms)
+⚠ Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_font/geist-latin.woff2 from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 156ms (next.js: 13ms, application-code: 142ms)
+ GET / 200 in 150ms (next.js: 11ms, application-code: 139ms)
+ GET / 200 in 487ms (next.js: 125ms, application-code: 362ms)
+ GET / 200 in 187ms (next.js: 16ms, application-code: 171ms)
+ GET / 200 in 186ms (next.js: 9ms, application-code: 177ms)
+ GET / 200 in 191ms (next.js: 12ms, application-code: 178ms)
+ GET / 200 in 79ms (next.js: 6ms, application-code: 73ms)
+ GET / 200 in 100ms (next.js: 9ms, application-code: 91ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:59:19)
+ GET / 200 in 83ms (next.js: 7ms, application-code: 77ms)
+ GET / 200 in 81ms (next.js: 7ms, application-code: 74ms)
+✓ Compiled in 137ms
+ GET / 200 in 211ms (next.js: 121ms, application-code: 89ms)
+✓ Compiled in 150ms
+ GET / 200 in 843ms (next.js: 198ms, application-code: 645ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 200 in 725ms (next.js: 162ms, application-code: 563ms)
+✓ Compiled in 122ms
+ GET / 200 in 224ms (next.js: 108ms, application-code: 116ms)
+✓ Compiled in 119ms
+ GET / 200 in 192ms (next.js: 134ms, application-code: 59ms)
+✓ Compiled in 126ms
+ GET / 200 in 170ms (next.js: 115ms, application-code: 55ms)
+✓ Compiled in 145ms
+ GET / 200 in 233ms (next.js: 105ms, application-code: 128ms)
+ GET / 200 in 69ms (next.js: 10ms, application-code: 59ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 113ms
+ GET / 200 in 709ms (next.js: 125ms, application-code: 584ms)
+ GET / 200 in 532ms (next.js: 6ms, application-code: 526ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 156ms
+ GET / 200 in 765ms (next.js: 184ms, application-code: 581ms)
+ GET / 200 in 491ms (next.js: 7ms, application-code: 484ms)
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 185ms
+ GET / 200 in 724ms (next.js: 162ms, application-code: 562ms)
+ GET / 200 in 448ms (next.js: 12ms, application-code: 436ms)
+✓ Compiled in 96ms
+ GET / 200 in 149ms (next.js: 99ms, application-code: 51ms)
+ GET / 200 in 601ms (next.js: 7ms, application-code: 593ms)
+✓ Compiled in 128ms
+ GET / 200 in 175ms (next.js: 118ms, application-code: 57ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 195ms
+ GET / 200 in 821ms (next.js: 176ms, application-code: 645ms)
+ GET / 200 in 616ms (next.js: 8ms, application-code: 608ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+ GET / 200 in 95ms (next.js: 9ms, application-code: 86ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+✓ Compiled in 183ms
+ GET / 200 in 275ms (next.js: 114ms, application-code: 161ms)
+ GET / 200 in 110ms (next.js: 10ms, application-code: 100ms)
+✓ Compiled in 142ms
+ GET / 200 in 180ms (next.js: 114ms, application-code: 66ms)
+✓ Compiled in 117ms
+ GET / 200 in 161ms (next.js: 106ms, application-code: 54ms)
+✓ Compiled in 110ms
+ GET / 200 in 178ms (next.js: 123ms, application-code: 55ms)
+✓ Compiled in 205ms
+ GET / 200 in 261ms (next.js: 119ms, application-code: 142ms)
+✓ Compiled in 144ms
+ GET / 200 in 286ms (next.js: 167ms, application-code: 119ms)
+✓ Compiled in 131ms
+ GET / 200 in 240ms (next.js: 154ms, application-code: 87ms)
+✓ Compiled in 93ms
+ GET / 200 in 128ms (next.js: 86ms, application-code: 42ms)
+✓ Compiled in 131ms
+ GET / 200 in 213ms (next.js: 126ms, application-code: 87ms)
+ GET / 200 in 47ms (next.js: 5ms, application-code: 42ms)
+✓ Compiled in 181ms
+ GET / 200 in 243ms (next.js: 167ms, application-code: 76ms)
+ GET / 200 in 540ms (next.js: 5ms, application-code: 535ms)
+✓ Compiled in 136ms
+ GET / 200 in 171ms (next.js: 95ms, application-code: 75ms)
+ GET / 200 in 32ms (next.js: 4ms, application-code: 27ms)
+✓ Compiled in 89ms
+ GET / 200 in 117ms (next.js: 75ms, application-code: 41ms)
+✓ Compiled in 80ms
+ GET / 200 in 130ms (next.js: 86ms, application-code: 44ms)
+✓ Compiled in 111ms
+ GET / 200 in 169ms (next.js: 112ms, application-code: 56ms)
+✓ Compiled in 118ms
+ GET / 200 in 224ms (next.js: 136ms, application-code: 87ms)
+✓ Compiled in 134ms
+ GET / 200 in 226ms (next.js: 158ms, application-code: 68ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+ GET / 200 in 401ms (next.js: 6ms, application-code: 396ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.5:3000
+- Environments: .env
+✓ Ready in 794ms
+
+ GET / 200 in 1615ms (next.js: 1051ms, application-code: 564ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+✓ Compiled in 182ms
+ GET / 200 in 240ms (next.js: 108ms, application-code: 133ms)
+ GET / 200 in 212ms (next.js: 7ms, application-code: 205ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+✓ Compiled in 121ms
+ GET / 200 in 157ms (next.js: 93ms, application-code: 64ms)
+✓ Compiled in 298ms
+ GET / 200 in 259ms (next.js: 170ms, application-code: 89ms)
+ GET / 200 in 181ms (next.js: 5ms, application-code: 176ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:63:19)
+✓ Compiled in 83ms
+ GET / 200 in 85ms (next.js: 53ms, application-code: 32ms)
+✓ Compiled in 161ms
+ GET / 200 in 206ms (next.js: 131ms, application-code: 75ms)
+✓ Compiled in 91ms
+ GET / 200 in 88ms (next.js: 56ms, application-code: 32ms)
+✓ Compiled in 143ms
+ GET / 200 in 110ms (next.js: 70ms, application-code: 40ms)
+✓ Compiled in 111ms
+ GET / 200 in 87ms (next.js: 58ms, application-code: 29ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 117ms
+ GET / 200 in 723ms (next.js: 69ms, application-code: 654ms)
+ GET / 200 in 625ms (next.js: 6ms, application-code: 619ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 227ms
+ GET / 200 in 494ms (next.js: 80ms, application-code: 414ms)
+ GET / 200 in 373ms (next.js: 5ms, application-code: 368ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 173ms
+ GET / 200 in 987ms (next.js: 125ms, application-code: 862ms)
+ GET / 200 in 718ms (next.js: 57ms, application-code: 661ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 133ms
+ GET / 200 in 921ms (next.js: 101ms, application-code: 820ms)
+ GET / 200 in 773ms (next.js: 22ms, application-code: 751ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+✓ Compiled in 228ms
+ GET / 200 in 211ms (next.js: 145ms, application-code: 66ms)
+✓ Compiled in 117ms
+ GET / 200 in 99ms (next.js: 60ms, application-code: 39ms)
+✓ Compiled in 183ms
+ GET / 200 in 89ms (next.js: 55ms, application-code: 35ms)
+ GET / 200 in 336ms (next.js: 4ms, application-code: 332ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+✓ Compiled in 344ms
+ GET / 200 in 425ms (next.js: 145ms, application-code: 280ms)
+✓ Compiled in 471ms
+ GET / 200 in 187ms (next.js: 113ms, application-code: 74ms)
+⚠ Fast Refresh had to perform a full reload when ./src/contexts/AuthContext.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 285ms
+ GET / 200 in 1031ms (next.js: 147ms, application-code: 883ms)
+ GET / 200 in 760ms (next.js: 34ms, application-code: 726ms)
+✓ Compiled in 298ms
+ GET / 200 in 383ms (next.js: 146ms, application-code: 237ms)
+✓ Compiled in 159ms
+ GET / 200 in 164ms (next.js: 107ms, application-code: 57ms)
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+✓ Compiled in 172ms
+ GET / 200 in 725ms (next.js: 100ms, application-code: 625ms)
+ GET / 200 in 567ms (next.js: 12ms, application-code: 555ms)
+✓ Compiled in 700ms
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 1673ms (next.js: 250ms, application-code: 1423ms)
+ GET / 200 in 969ms (next.js: 37ms, application-code: 932ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+[browser] Firebase signUp error: FirebaseError: Firebase: Error (auth/email-already-in-use).
+    at async signUp (src/lib/firebase.ts:39:28)
+    at async handleSignUp (src/contexts/AuthContext.tsx:101:22)
+    at async handleSignup (src/components/AuthModal.tsx:100:22)
+  37 |     console.log('Firebase signUp called with:', { email, name, mobile, country });
+  38 |     
+> 39 |     const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+     |                            ^
+  40 |     const user = userCredential.user;
+  41 |     
+  42 |     console.log('Firebase auth successful, user UID:', user.uid); (src/lib/firebase.ts:60:13)
+[browser] Error details: {
+  code: [32m'auth/email-already-in-use'[39m,
+  message: [32m'Firebase: Error (auth/email-already-in-use).'[39m,
+  stack: [32m'FirebaseError: Firebase: Error (auth/email-already-in-use).\n'[39m +
+    [32m'    at createErrorInternal (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:646:41)\n'[39m +
+    [32m'    at _createError (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:613:12)\n'[39m +
+    [32m'    at _makeTaggedError (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1157:19)\n'[39m +
+    [32m'    at _performFetchWithErrorHandling (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1068:23)\n'[39m +
+    [32m'    at async _performSignInRequest (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1092:28)\n'[39m +
+    [32m'    at async createUserWithEmailAndPassword (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:5980:22)\n'[39m +
+    [32m'    at async signUp (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:646:32)\n'[39m +
+    [32m'    at async handleSignUp (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:888:28)\n'[39m +
+    [32m'    at async handleSignup (http://localhost:3000/_next/static/chunks/src_0fccm0w._.js:1044:28)'[39m
+} 
+    at signUp (src/lib/firebase.ts:61:13)
+    at async handleSignUp (src/contexts/AuthContext.tsx:101:22)
+    at async handleSignup (src/components/AuthModal.tsx:100:22)
+  59 |   } catch (error: any) {
+  60 |     console.error('Firebase signUp error:', error);
+> 61 |     console.error('Error details:', {
+     |             ^
+  62 |       code: error.code,
+  63 |       message: error.message,
+  64 |       stack: error.stack (src/lib/firebase.ts:61:13)
+[browser] Signup failed: Firebase: Error (auth/email-already-in-use). 
+    at handleSignup (src/components/AuthModal.tsx:145:17)
+  143 |         }
+  144 |       } else {
+> 145 |         console.error('Signup failed:', result.error);
+      |                 ^
+  146 |         if (result.error?.includes('email-already-in-use')) {
+  147 |           setErrors({ email: "Email already exists, please login instead" });
+  148 |           doShake(); (src/components/AuthModal.tsx:145:17)
+✓ Compiled in 259ms
+ GET / 200 in 224ms (next.js: 148ms, application-code: 77ms)
+✓ Compiled in 241ms
+ GET / 200 in 219ms (next.js: 129ms, application-code: 90ms)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:179:5)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+✓ Compiled in 211ms
+ GET / 200 in 324ms (next.js: 98ms, application-code: 226ms)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:92:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:93:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:187:20)
+  91 |   } catch (error: any) {
+  92 |     console.error('Firebase signIn error:', error);
+> 93 |     console.error('Error details:', {
+     |             ^
+  94 |       code: error.code,
+  95 |       message: error.message,
+  96 |       stack: error.stack (src/lib/firebase.ts:93:13)
+[browser] Login failed: Failed to get document because the client is offline. 
+    at handleLogin (src/components/AuthModal.tsx:203:11)
+  201 |           errs.password = "Incorrect password.";
+  202 |         } else {
+> 203 |           errs.email = result.error || "Login failed";
+      |           ^
+  204 |         }
+  205 |         setErrors(errs);
+  206 |         doShake(); (src/components/AuthModal.tsx:203:11)
+[browser] Firebase signUp error: FirebaseError: Firebase: Error (auth/email-already-in-use).
+    at async signUp (src/lib/firebase.ts:39:28)
+    at async handleSignUp (src/contexts/AuthContext.tsx:101:22)
+    at async handleSignup (src/components/AuthModal.tsx:100:22)
+  37 |     console.log('Firebase signUp called with:', { email, name, mobile, country });
+  38 |     
+> 39 |     const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+     |                            ^
+  40 |     const user = userCredential.user;
+  41 |     
+  42 |     console.log('Firebase auth successful, user UID:', user.uid); (src/lib/firebase.ts:60:13)
+[browser] Error details: {
+  code: [32m'auth/email-already-in-use'[39m,
+  message: [32m'Firebase: Error (auth/email-already-in-use).'[39m,
+  stack: [32m'FirebaseError: Firebase: Error (auth/email-already-in-use).\n'[39m +
+    [32m'    at createErrorInternal (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:646:41)\n'[39m +
+    [32m'    at _createError (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:613:12)\n'[39m +
+    [32m'    at _makeTaggedError (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1157:19)\n'[39m +
+    [32m'    at _performFetchWithErrorHandling (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1068:23)\n'[39m +
+    [32m'    at async _performSignInRequest (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1092:28)\n'[39m +
+    [32m'    at async createUserWithEmailAndPassword (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:5980:22)\n'[39m +
+    [32m'    at async signUp (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:646:32)\n'[39m +
+    [32m'    at async handleSignUp (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:888:28)\n'[39m +
+    [32m'    at async handleSignup (http://localhost:3000/_next/static/chunks/src_0fccm0w._.js?id=%255Bproject%255D%252Fsrc%252Fcomponents%252FAuthModal.tsx+%255Bapp-client%255D+%2528ecmascript%2529:107:28)'[39m
+} 
+    at signUp (src/lib/firebase.ts:61:13)
+    at async handleSignUp (src/contexts/AuthContext.tsx:101:22)
+    at async handleSignup (src/components/AuthModal.tsx:100:22)
+  59 |   } catch (error: any) {
+  60 |     console.error('Firebase signUp error:', error);
+> 61 |     console.error('Error details:', {
+     |             ^
+  62 |       code: error.code,
+  63 |       message: error.message,
+  64 |       stack: error.stack (src/lib/firebase.ts:61:13)
+[browser] Signup failed: Firebase: Error (auth/email-already-in-use). 
+    at handleSignup (src/components/AuthModal.tsx:145:17)
+  143 |         }
+  144 |       } else {
+> 145 |         console.error('Signup failed:', result.error);
+      |                 ^
+  146 |         if (result.error?.includes('email-already-in-use')) {
+  147 |           setErrors({ email: "Email already exists, please login instead" });
+  148 |           doShake(); (src/components/AuthModal.tsx:145:17)
+✓ Compiled in 514ms
+ GET / 200 in 326ms (next.js: 123ms, application-code: 204ms)
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 854ms (next.js: 6ms, application-code: 848ms)
+ GET / 200 in 490ms (next.js: 139ms, application-code: 351ms)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+✓ Compiled in 242ms
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 1216ms (next.js: 156ms, application-code: 1060ms)
+ GET / 200 in 1012ms (next.js: 6ms, application-code: 1006ms)
+ GET / 200 in 112ms (next.js: 8ms, application-code: 104ms)
+[browser] Firebase signIn error: FirebaseError: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).
+    at async signIn (src/lib/firebase.ts:91:28)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:200:22)
+  89 |     console.log('Firebase signIn called with:', { email });
+  90 |     
+> 91 |     const userCredential = await signInWithEmailAndPassword(auth, email, password);
+     |                            ^
+  92 |     const user = userCredential.user;
+  93 |     
+  94 |     console.log('Firebase signIn successful, user UID:', user.uid); (src/lib/firebase.ts:109:13)
+[browser] Error details: {
+  code: [32m'auth/api-key-not-valid.-please-pass-a-valid-api-key.'[39m,
+  message: [32m'Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).'[39m,
+  stack: [32m'FirebaseError: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).\n'[39m +
+    [32m'    at createErrorInternal (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:646:41)\n'[39m +
+    [32m'    at _fail (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:610:11)\n'[39m +
+    [32m'    at _performFetchWithErrorHandling (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1076:17)\n'[39m +
+    [32m'    at async _performSignInRequest (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1092:28)\n'[39m +
+    [32m'    at async _signInWithCredential (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:5574:22)\n'[39m +
+    [32m'    at async signIn (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:705:32)\n'[39m +
+    [32m'    at async handleSignIn (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:931:28)\n'[39m +
+    [32m'    at async handleLogin (http://localhost:3000/_next/static/chunks/src_0fccm0w._.js:1135:28)'[39m
+} 
+    at signIn (src/lib/firebase.ts:110:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:200:22)
+  108 |   } catch (error: any) {
+  109 |     console.error('Firebase signIn error:', error);
+> 110 |     console.error('Error details:', {
+      |             ^
+  111 |       code: error.code,
+  112 |       message: error.message,
+  113 |       stack: error.stack (src/lib/firebase.ts:110:13)
+[browser] Login failed: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.). 
+    at handleLogin (src/components/AuthModal.tsx:212:17)
+  210 |         }
+  211 |       } else {
+> 212 |         console.error('Login failed:', result.error);
+      |                 ^
+  213 |         const errs: Record<string, string> = {};
+  214 |         
+  215 |         // Handle specific Firebase errors (src/components/AuthModal.tsx:212:17)
+[browser] Firebase signIn error: FirebaseError: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).
+    at async signIn (src/lib/firebase.ts:91:28)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:200:22)
+  89 |     console.log('Firebase signIn called with:', { email });
+  90 |     
+> 91 |     const userCredential = await signInWithEmailAndPassword(auth, email, password);
+     |                            ^
+  92 |     const user = userCredential.user;
+  93 |     
+  94 |     console.log('Firebase signIn successful, user UID:', user.uid); (src/lib/firebase.ts:109:13)
+[browser] Error details: {
+  code: [32m'auth/api-key-not-valid.-please-pass-a-valid-api-key.'[39m,
+  message: [32m'Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).'[39m,
+  stack: [32m'FirebaseError: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.).\n'[39m +
+    [32m'    at createErrorInternal (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:646:41)\n'[39m +
+    [32m'    at _fail (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:610:11)\n'[39m +
+    [32m'    at _performFetchWithErrorHandling (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1076:17)\n'[39m +
+    [32m'    at async _performSignInRequest (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:1092:28)\n'[39m +
+    [32m'    at async _signInWithCredential (http://localhost:3000/_next/static/chunks/node_modules_%40firebase_auth_dist_esm_0mb0ufe._.js:5574:22)\n'[39m +
+    [32m'    at async signIn (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:705:32)\n'[39m +
+    [32m'    at async handleSignIn (http://localhost:3000/_next/static/chunks/src_0la_nv9._.js:931:28)\n'[39m +
+    [32m'    at async handleLogin (http://localhost:3000/_next/static/chunks/src_0fccm0w._.js:1135:28)'[39m
+} 
+    at signIn (src/lib/firebase.ts:110:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:200:22)
+  108 |   } catch (error: any) {
+  109 |     console.error('Firebase signIn error:', error);
+> 110 |     console.error('Error details:', {
+      |             ^
+  111 |       code: error.code,
+  112 |       message: error.message,
+  113 |       stack: error.stack (src/lib/firebase.ts:110:13)
+[browser] Login failed: Firebase: Error (auth/api-key-not-valid.-please-pass-a-valid-api-key.). 
+    at handleLogin (src/components/AuthModal.tsx:212:17)
+  210 |         }
+  211 |       } else {
+> 212 |         console.error('Login failed:', result.error);
+      |                 ^
+  213 |         const errs: Record<string, string> = {};
+  214 |         
+  215 |         // Handle specific Firebase errors (src/components/AuthModal.tsx:212:17)
+✓ Compiled in 262ms
+⚠ Fast Refresh had to perform a full reload when ./src/lib/firebase.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 495ms (next.js: 265ms, application-code: 230ms)
+ GET / 200 in 1354ms (next.js: 13ms, application-code: 1341ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+ GET / 200 in 211ms (next.js: 14ms, application-code: 197ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:109:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:110:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:200:22)
+  108 |   } catch (error: any) {
+  109 |     console.error('Firebase signIn error:', error);
+> 110 |     console.error('Error details:', {
+      |             ^
+  111 |       code: error.code,
+  112 |       message: error.message,
+  113 |       stack: error.stack (src/lib/firebase.ts:110:13)
+[browser] Login failed: Failed to get document because the client is offline. 
+    at handleLogin (src/components/AuthModal.tsx:212:17)
+  210 |         }
+  211 |       } else {
+> 212 |         console.error('Login failed:', result.error);
+      |                 ^
+  213 |         const errs: Record<string, string> = {};
+  214 |         
+  215 |         // Handle specific Firebase errors (src/components/AuthModal.tsx:212:17)
+✓ Compiled in 1192ms
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 432ms (next.js: 250ms, application-code: 182ms)
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 174ms (next.js: 45ms, application-code: 130ms)
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⚠ Fast Refresh had to perform a full reload when ./node_modules/firebase/firestore/dist/esm/index.esm.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 594ms (next.js: 7ms, application-code: 588ms)
+ GET / 200 in 618ms (next.js: 7ms, application-code: 611ms)
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 751ms (next.js: 10ms, application-code: 741ms)
+ GET / 200 in 754ms (next.js: 83ms, application-code: 671ms)
+ GET / 200 in 757ms (next.js: 180ms, application-code: 577ms)
+ GET / 200 in 619ms (next.js: 132ms, application-code: 487ms)
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 1339ms (next.js: 130ms, application-code: 1209ms)
+⨯ ReferenceError: ThemeProvider is not defined
+    at RootLayout (src\app\layout.tsx:44:10)
+  42 |       </head>
+  43 |       <body className="antialiased bg-background text-foreground">
+> 44 |         <ThemeProvider>
+     |          ^
+  45 |           <ToastProvider>
+  46 |             <AuthProvider>
+  47 |               {children} {
+  digest: '1654398080'
+}
+ GET / 200 in 1251ms (next.js: 18ms, application-code: 1234ms)
+ GET / 200 in 152ms (next.js: 17ms, application-code: 135ms)
+ GET / 500 in 301ms (next.js: 20ms, application-code: 280ms)
+✓ Compiled in 527ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Navbar (src\components\Navbar.tsx:16:38)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '4087905325'
+}
+ GET / 500 in 1226ms (next.js: 175ms, application-code: 1051ms)
+✓ Compiled in 403ms
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Navbar (src\components\Navbar.tsx:16:38)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '873180003'
+}
+ GET / 500 in 1385ms (next.js: 214ms, application-code: 1171ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 177ms
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Navbar (src\components\Navbar.tsx:16:38)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '719359234'
+}
+ GET / 500 in 608ms (next.js: 101ms, application-code: 507ms)
+✓ Compiled in 198ms
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Navbar (src\components\Navbar.tsx:16:38)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '719359234'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 649ms (next.js: 102ms, application-code: 546ms)
+⨯ ReferenceError: useTheme is not defined
+    at Navbar (src\components\Navbar.tsx:15:30)
+  13 | export function Navbar({ currentPage, setCurrentPage, onAuth }: NavbarProps) {
+  14 |   const { user, logOut } = useAuth();
+> 15 |   const { isDark, toggle } = useTheme();
+     |                              ^
+  16 |   const [mobileOpen, setMobileOpen] = useState(false);
+  17 |
+  18 |   const links = [ {
+  digest: '2616425415'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 234ms
+ GET / 500 in 1163ms (next.js: 169ms, application-code: 994ms)
+✓ Compiled in 313ms
+⨯ ReferenceError: toggle is not defined
+    at Navbar (src\components\Navbar.tsx:85:24)
+  83 |           <div className="hidden md:flex items-center gap-2">
+  84 |             <button 
+> 85 |               onClick={toggle} 
+     |                        ^
+  86 |               className="w-9 h-9 rounded-xl flex items-center justify-center border border...
+  87 |               aria-label="Toggle theme"
+  88 |             > {
+  digest: '2977853792'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 1202ms (next.js: 150ms, application-code: 1053ms)
+✓ Compiled in 171ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Landing (src\components\Landing.tsx:12:30)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '3010674663'
+}
+ GET / 500 in 942ms (next.js: 103ms, application-code: 838ms)
+✓ Compiled in 182ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Landing (src\components\Landing.tsx:12:30)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '1481626763'
+}
+ GET / 500 in 1299ms (next.js: 130ms, application-code: 1169ms)
+✓ Compiled in 230ms
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Landing (src\components\Landing.tsx:12:30)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '1750010893'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 1078ms (next.js: 133ms, application-code: 945ms)
+✓ Compiled in 228ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: useTheme must be used within a ThemeProvider
+    at useTheme (src\contexts\ThemeContext.tsx:52:11)
+    at Landing (src\components\Landing.tsx:12:30)
+  50 |   const context = useContext(ThemeContext);
+  51 |   if (!context) {
+> 52 |     throw new Error('useTheme must be used within a ThemeProvider');
+     |           ^
+  53 |   }
+  54 |   return context;
+  55 | } {
+  digest: '847236174'
+}
+ GET / 500 in 975ms (next.js: 133ms, application-code: 842ms)
+✓ Compiled in 335ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ ReferenceError: useTheme is not defined
+    at Landing (src\components\Landing.tsx:11:22)
+   9 |
+  10 | export function Landing({ navigate }: LandingProps) {
+> 11 |   const { isDark } = useTheme();
+     |                      ^
+  12 |   const ref = useRef<HTMLDivElement>(null);
+  13 |
+  14 |   useEffect(() => { {
+  digest: '1924538319'
+}
+ GET / 500 in 1153ms (next.js: 147ms, application-code: 1006ms)
+✓ Compiled in 199ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '1389401594'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 861ms (next.js: 141ms, application-code: 720ms)
+✓ Compiled in 213ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '1516118452'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 801ms (next.js: 158ms, application-code: 643ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 166ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '4057638743'
+}
+ GET / 500 in 623ms (next.js: 86ms, application-code: 537ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 135ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '4057638743'
+}
+ GET / 500 in 839ms (next.js: 93ms, application-code: 746ms)
+✓ Compiled in 244ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '281136925'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 915ms (next.js: 131ms, application-code: 783ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 149ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '3345020981'
+}
+ GET / 500 in 901ms (next.js: 110ms, application-code: 791ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 300ms
+⨯ ReferenceError: isDark is not defined
+    at Landing (src\components\Landing.tsx:112:23)
+  110 |       <section ref={ref} className="relative -mt-14 z-10 max-w-5xl mx-auto px-4">
+  111 |         <div className="backdrop-blur-lg rounded-2xl p-6 sm:p-8 shadow-xl border" style={{
+> 112 |           background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)',
+      |                       ^
+  113 |           borderColor: isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.08)'
+  114 |         }}>
+  115 |           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6"> {
+  digest: '3345020981'
+}
+ GET / 500 in 192ms (next.js: 9ms, application-code: 183ms)
+✓ Compiled in 309ms
+⨯ ReferenceError: isDark is not defined
+    at <unknown> (src\components\Landing.tsx:148:24)
+    at Array.map (<anonymous>)
+    at Landing (src\components\Landing.tsx:146:18)
+  146 |           {FEATS.map((f, i) => {
+  147 |             const c = FC[i];
+> 148 |             const ba = isDark ? "1A" : "12";
+      |                        ^
+  149 |             return (
+  150 |               <div key={i} className="hover:transform hover:-translate-y-1 hover:shadow-x...
+  151 |                 background: isDark ? 'rgba(26,23,38,0.88)' : 'rgba(255,255,255,0.82)', {
+  digest: '3345020981'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 500 in 1027ms (next.js: 142ms, application-code: 885ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 183ms
+ GET / 200 in 669ms (next.js: 91ms, application-code: 578ms)
+✓ Compiled in 438ms
+ GET / 200 in 150ms (next.js: 100ms, application-code: 49ms)
+[browser] Error fetching user data: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/contexts/AuthContext.tsx:78:19)
+[browser] Firebase signIn error: FirebaseError: Failed to get document because the client is offline.
+FirebaseError: Failed to get document because the client is offline. (src/lib/firebase.ts:109:13)
+[browser] Error details: {
+  code: [32m'unavailable'[39m,
+  message: [32m'Failed to get document because the client is offline.'[39m,
+  stack: [32m'FirebaseError: Failed to get document because the client is offline.'[39m
+} 
+    at signIn (src/lib/firebase.ts:110:13)
+    at async handleSignIn (src/contexts/AuthContext.tsx:119:22)
+    at async handleLogin (src/components/AuthModal.tsx:198:22)
+  108 |   } catch (error: any) {
+  109 |     console.error('Firebase signIn error:', error);
+> 110 |     console.error('Error details:', {
+      |             ^
+  111 |       code: error.code,
+  112 |       message: error.message,
+  113 |       stack: error.stack (src/lib/firebase.ts:110:13)
+[browser] Login failed: Failed to get document because the client is offline. 
+    at handleLogin (src/components/AuthModal.tsx:210:17)
+  208 |         }
+  209 |       } else {
+> 210 |         console.error('Login failed:', result.error);
+      |                 ^
+  211 |         const errs: Record<string, string> = {};
+  212 |         
+  213 |         // Handle specific Firebase errors (src/components/AuthModal.tsx:210:17)
